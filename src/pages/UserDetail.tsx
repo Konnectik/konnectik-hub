@@ -124,7 +124,7 @@ const UserDetail = () => {
             <div><span className="text-muted-foreground">Gender:</span> <span className="font-medium capitalize">{profile.gender || "—"}</span></div>
             <div><span className="text-muted-foreground">DOB:</span> <span className="font-medium">{profile.date_of_birth || "—"}</span></div>
             <div><span className="text-muted-foreground">Referral Code:</span> <span className="font-medium">{profile.referral_code || "—"}</span></div>
-            <div><span className="text-muted-foreground">Terms Agreed:</span> <span className="font-medium">{profile.terms_agreed_at ? new Date(profile.terms_agreed_at).toLocaleDateString() : "—"}</span></div>
+            <div><span className="text-muted-foreground">Prise de connaissance:</span> <span className="font-medium">{profile.terms_agreed_at ? new Date(profile.terms_agreed_at).toLocaleDateString() : "—"}</span></div>
             <div><span className="text-muted-foreground">Joined:</span> <span className="font-medium">{new Date(profile.created_at).toLocaleDateString()}</span></div>
           </div>
         </CardContent>

@@ -135,9 +135,12 @@ const ProfileSettings = () => {
             placeholder="Company or business name"
           />
         </div>
+        <a className="block text-sm text-primary underline" href="https://app.konnectik.cm/legal" target="_blank" rel="noopener noreferrer">
+          Conditions, confidentialité et conventions
+        </a>
         {profile?.terms_agreed_at && (
           <div className="space-y-1.5">
-            <Label>Terms & Policy Agreed</Label>
+            <Label>Prise de connaissance</Label>
             <Input
               value={new Date(profile.terms_agreed_at).toLocaleString()}
               disabled

@@ -148,6 +148,9 @@ const SignIn = () => {
             Don't have an account?{" "}
             <Link to="/signup" className="text-primary font-semibold">Sign Up</Link>
           </p>
+          <a className="mt-4 block text-center text-sm underline" target="_blank" rel="noopener noreferrer" href="https://app.konnectik.cm/legal">
+            Conditions et confidentialité
+          </a>
         </div>
       </div>
 

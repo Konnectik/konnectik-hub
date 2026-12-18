@@ -142,8 +142,9 @@ const SignUp = () => {
                 onCheckedChange={(checked) => setAgreed(checked === true)}
               />
               <label htmlFor="terms" className="text-sm">
-                I agree to the{" "}
-                <a href="#" className="underline font-medium">Terms & Policy</a>
+                J’ai pris connaissance des projets de{" "}
+                <a href="https://app.konnectik.cm/legal/terms" target="_blank" rel="noopener noreferrer" className="underline font-medium">CGU</a> et de{" "}
+                <a href="https://app.konnectik.cm/legal/privacy" target="_blank" rel="noopener noreferrer" className="underline font-medium">politique de confidentialité</a>.
               </label>
             </div>
 
